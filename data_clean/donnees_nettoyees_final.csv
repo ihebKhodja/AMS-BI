@@ -1,4 +1,4 @@
-Age;Gender;Region;CityCode;TotalSpent;TotalPur;LastPur;NovelPur;ChildPur;YouthPur;CookPur;DiyPur;RefPur;ArtPur;GeogPur;ProvCook;ProvAtlas;ProvArt;ProvPur;AncienneteMois;Age_impute;CityCode_impute
+Age;Gender;Region;CityCode;TotalSpent;TotalPur;LastPur;NovelPur;ChildPur;YouthPur;CookPur;DiyPur;RefPur;ArtPur;GeogPur;ProvCook;ProvAtlas;ProvArt;ProvPur;FirstPur;Age_impute;CityCode_impute
 56.0;Femme;SW;M;297;5;14;3;0;1;1;0;0;0;0;0;0;0;No;20.4;False;False
 23.0;Homme;NE;S;128;4;8;2;0;0;0;0;0;0;0;0;0;0;No;8.5;False;False
 61.0;Femme;NE;D;138;10;22;3;2;1;2;0;1;0;1;1;0;0;No;54.7;False;False
